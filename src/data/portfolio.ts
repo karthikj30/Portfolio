@@ -435,7 +435,7 @@ export const githubProjects: GithubProject[] = [
       "A patient pre-consultation assistant — guided symptom intake, urgency detection, and doctor-ready reports for better continuity of care.",
     stack: "Node · Express · PostgreSQL",
     href: "https://github.com/karthikj30/HealthSaathi",
-    demo: "https://healthsaathi-fawn.vercel.app",
+    demo: "https://healthsaathi-one.vercel.app",
     image: "/images/projects/healthsaathi.png",
   },
   {
