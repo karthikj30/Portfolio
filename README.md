@@ -1,4 +1,53 @@
+# Portfolio
+
+My personal portfolio website: projects, experience, skills and writing, with a Three.js galaxy background.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+<!-- ARCH-OVERVIEW:START -->
+## 🏗️ Architecture at a Glance
+
+**Live site:** [karthikjanardhan.me](https://karthikjanardhan.me)
+
+### Architecture diagram
+
+```mermaid
+flowchart LR
+    V["Visitor"] --> APP["Next.js App Router<br/>single page"]
+    APP --> DATA[("src/data/portfolio.ts<br/>projects · skills · experience")]
+    APP --> FX["Three.js galaxy + particle field<br/>framer-motion reveals"]
+    APP --> GH["GitHub REST API<br/>profile + repo stats"]
+    APP --> MED["/api/medium route<br/>Medium RSS feed"]
+    APP --> PUB[("public/<br/>images · videos · resume.pdf")]
+```
+
+### Basic workflow
+
+1. The page opens with an intro sequence and a Three.js galaxy background.
+2. Sections (Hero, About, Experience, Projects, Skills, Certifications, TryHackMe, Writing, Contact) are rendered from one typed data file, `src/data/portfolio.ts`.
+3. GitHub stats are fetched from the GitHub REST API. Blog posts come from Medium through the `/api/medium` route.
+4. Project cards open a modal with screenshots and videos. The resume opens in a modal viewer.
+
+### Tech stack
+
+| Layer | Technologies |
+|---|---|
+| Framework | Next.js (App Router), React, TypeScript |
+| Styling & motion | Tailwind CSS, framer-motion |
+| 3D / graphics | Three.js |
+| Icons | lucide-react, react-icons |
+| Data | GitHub REST API, Medium RSS |
+| Hosting | Vercel (custom domain) |
+
+### Algorithms
+
+| Algorithm | Purpose |
+|---|---|
+| **Particle system** (Three.js buffer geometry) | Animated galaxy and particle background |
+| **Intersection-based reveal** | Animates sections as they scroll into view |
+
+No machine-learning model is used.
+<!-- ARCH-OVERVIEW:END -->
 
 ## Getting Started
 
