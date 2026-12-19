@@ -325,6 +325,7 @@ export const projects: Project[] = [
       "An observability stack for local LLM inference — Prometheus + Grafana dashboards, LiteLLM for API-key usage logging, PostgreSQL request logs, and a custom Python exporter. It tracks token consumption, request latency, GPU utilization, and model failures, enabling faster failure investigation, load correlation, and capacity planning across model-serving workloads.",
     image: "/images/projects/nse-observability.png",
     href: "https://github.com/karthikj30/NSE_Observability",
+    demo: "https://nse-llm-observability.vercel.app",
   },
   {
     name: "VendorConnect",
@@ -348,6 +349,7 @@ export const projects: Project[] = [
       "A Django-powered learning platform that connects skill development with real job opportunities. Skillora brings together courses, job matching, and instructor-led learning in one place, helping learners build in-demand skills and translate them into career growth.",
     image: "/images/projects/skillora.png",
     href: "https://github.com/karthikj30/Skillora",
+    demo: "https://skillora-ojbz.onrender.com",
   },
   {
     name: "EV-Bharat",
