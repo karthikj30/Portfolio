@@ -394,7 +394,6 @@ export const githubProjects: GithubProject[] = [
       "A digital heritage platform for Sikkim's 200+ monasteries — 360° virtual tours, interactive maps, and a reward system for spiritual tourism.",
     stack: "React · Maps · 360° Media",
     href: "https://github.com/karthikj30/Monastery360",
-    image: "/images/projects/monastery360.png",
   },
   {
     name: "Karigar",
@@ -420,7 +419,6 @@ export const githubProjects: GithubProject[] = [
       "A culturally-inspired travel planner for exploring, planning, and booking journeys across India's destinations.",
     stack: "React · React Router",
     href: "https://github.com/karthikj30/BharatYatra",
-    image: "/images/projects/bharatyatra.png",
   },
   {
     name: "DebtEase",
@@ -454,7 +452,6 @@ export const githubProjects: GithubProject[] = [
     description: "Built for the Bharatiya Antariksh Hackathon (ISRO).",
     stack: "Python",
     href: "https://github.com/karthikj30/GForce",
-    image: "/images/projects/gforce.png",
   },
 ];
 
